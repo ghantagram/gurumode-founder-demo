@@ -1,0 +1,696 @@
+{
+ "format": "gurumode-lesson-pack-1",
+ "opening": "step_by_step",
+ "rationale": "Following the motion from the handwheel to the meeting teeth makes the hidden connection between turning and sliding clear.",
+ "lessons": [
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-rack-pinion-show-me",
+   "title": "From turning to straight travel",
+   "question": "How does a rack and pinion turn rotation into straight-line movement?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_rack_pinion",
+   "scene": {
+    "package_digest": "fec46329413970c21f4adad2cd25f8833742c3fb0c8011bf5c13f5e5a6332462",
+    "manifest_digest": "84bdc5845eece20da5bde1db56863ccfdc03112528b99c3eccbd57d05966b759"
+   },
+   "method": {
+    "kind": "step_by_step",
+    "steps": [
+     {
+      "title": "A round gear and a straight bar",
+      "text": "The pinion is the round gear. The rack is the straight toothed bar beneath it; its guides keep its travel straight.",
+      "highlight": [
+       "pinion",
+       "rack_teeth",
+       "rack_carrier",
+       "left_guide",
+       "right_guide"
+      ],
+      "marks": [],
+      "watch": "Look at the round pinion above the rack and the guides surrounding the straight bar.",
+      "set": {
+       "target_angle": 3.141592653589793,
+       "pitch_radius": 0.05,
+       "elapsed_time": 0
+      },
+      "view": "whole"
+     },
+     {
+      "title": "Follow the turning path",
+      "text": "The handwheel, shaft and pinion turn together. The dots trace how rotation passes from the wheel along the shaft to the gear.",
+      "highlight": [
+       "handwheel",
+       "shaft",
+       "pinion"
+      ],
+      "marks": [
+       "motion_path",
+       "turn"
+      ],
+      "watch": "At this halfway snapshot, notice the turned handwheel and pinion; the arrow shows the turning direction.",
+      "set": {
+       "elapsed_time": 1
+      },
+      "view": "drive"
+     },
+     {
+      "title": "Teeth turn motion into travel",
+      "text": "The pinion teeth push the rack teeth along. The dots show motion passing between them; with no slipping, the rack follows the gear's turning edge.",
+      "highlight": [
+       "pinion",
+       "rack_teeth"
+      ],
+      "marks": [
+       "tooth_push"
+      ],
+      "watch": "Look closely where the pinion teeth meet the rack teeth beneath the axle.",
+      "view": "contact"
+     },
+     {
+      "title": "The rule for straight speed",
+      "text": "Pitch radius is the gear's effective rolling radius. Rack velocity equals this radius times the turning rate; velocity tells both speed and direction.",
+      "highlight": [
+       "pinion",
+       "rack_carrier",
+       "left_guide",
+       "right_guide"
+      ],
+      "marks": [
+       "radius",
+       "velocity"
+      ],
+      "watch": "Compare the pinion's radius label with the rack velocity label beside the guided bar.",
+      "view": "travel",
+      "formula": {
+       "template": "{pitch_radius} m × {current_angular_frequency} /s = {rack_speed} m/s"
+      }
+     },
+     {
+      "title": "A larger gear travels farther",
+      "text": "Keep the same turn and make the pitch radius larger. The rack now travels farther and faster because a larger rolling circle covers more distance in the same turn.",
+      "highlight": [
+       "pinion",
+       "rack_carrier",
+       "scale"
+      ],
+      "marks": [
+       "radius",
+       "velocity",
+       "position"
+      ],
+      "watch": "The pinion is larger, the rack is farther along the reference strip, and its velocity label has increased.",
+      "set": {
+       "pitch_radius": 0.1,
+       "elapsed_time": 1
+      },
+      "view": "travel"
+     },
+     {
+      "title": "After the turning ends",
+      "text": "The rack has already moved away from its starting place. If we look later, after the drive has finished, what happens to its velocity?",
+      "highlight": [
+       "pinion",
+       "rack_carrier"
+      ],
+      "marks": [
+       "velocity",
+       "position"
+      ],
+      "view": "whole",
+      "predict": {
+       "question": "Will rack velocity go up, go down, or stay the same when we advance beyond the end of the drive?",
+       "set": {
+        "elapsed_time": 3
+       },
+       "output_id": "rack_speed",
+       "explanation": "Rack velocity goes down to zero because the pinion stops turning. The rack keeps its new position, so being displaced does not mean it is still moving."
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole machine",
+      "camera_position": [
+       74.1963,
+       51.2709,
+       110.5591
+      ],
+      "camera_target": [
+       0.0,
+       -3.4001,
+       -0.0845
+      ],
+      "focus_part_ids": [
+       "base",
+       "handwheel",
+       "pinion",
+       "rack_carrier",
+       "left_guide",
+       "right_guide"
+      ]
+     },
+     {
+      "id": "drive",
+      "label": "Turning path",
+      "camera_position": [
+       16.0759,
+       11.8454,
+       20.6294
+      ],
+      "camera_target": [
+       0.0,
+       0.0,
+       -3.3434
+      ],
+      "focus_part_ids": [
+       "handwheel",
+       "shaft",
+       "pinion"
+      ]
+     },
+     {
+      "id": "contact",
+      "label": "Meeting teeth",
+      "camera_position": [
+       36.9066,
+       26.2943,
+       55.0462
+      ],
+      "camera_target": [
+       0.0,
+       -0.9001,
+       0.01
+      ],
+      "focus_part_ids": [
+       "pinion",
+       "rack_teeth"
+      ]
+     },
+     {
+      "id": "travel",
+      "label": "Straight travel",
+      "camera_position": [
+       74.1963,
+       52.2709,
+       110.7936
+      ],
+      "camera_target": [
+       0.0,
+       -2.4001,
+       0.15
+      ],
+      "focus_part_ids": [
+       "pinion",
+       "rack_carrier",
+       "left_guide",
+       "right_guide",
+       "scale"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "turn",
+      "kind": "direction",
+      "part_id": "pinion",
+      "text": "Pinion turning",
+      "node_id": "pinion_rotation_rate"
+     },
+     {
+      "id": "motion_path",
+      "kind": "flow",
+      "part_id": "handwheel",
+      "text": "Rotation passes along the shaft",
+      "to_part_id": "pinion",
+      "via_part_ids": [
+       "shaft"
+      ]
+     },
+     {
+      "id": "tooth_push",
+      "kind": "flow",
+      "part_id": "pinion",
+      "text": "Motion passes through the teeth",
+      "to_part_id": "rack_teeth"
+     },
+     {
+      "id": "velocity",
+      "kind": "label",
+      "part_id": "rack_carrier",
+      "text": "Rack velocity",
+      "node_id": "rack_speed"
+     },
+     {
+      "id": "radius",
+      "kind": "label",
+      "part_id": "pinion",
+      "text": "Pitch radius",
+      "node_id": "pitch_radius"
+     },
+     {
+      "id": "position",
+      "kind": "label",
+      "part_id": "rack_carrier",
+      "text": "Travel from start",
+      "node_id": "rack_displacement"
+     }
+    ],
+    "phases": {
+     "input_id": "elapsed_time",
+     "items": [
+      {
+       "label": "Drive turns",
+       "until": 2
+      },
+      {
+       "label": "Position held",
+       "until": 10
+      }
+     ]
+    }
+   }
+  },
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-rack-pinion-show-me-try",
+   "title": "From turning to straight travel",
+   "question": "How does a rack and pinion turn rotation into straight-line movement?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_rack_pinion",
+   "scene": {
+    "package_digest": "fec46329413970c21f4adad2cd25f8833742c3fb0c8011bf5c13f5e5a6332462",
+    "manifest_digest": "84bdc5845eece20da5bde1db56863ccfdc03112528b99c3eccbd57d05966b759"
+   },
+   "method": {
+    "kind": "predict_and_try",
+    "prompt": "Predict the rack velocity in each case, then run the model to see the answer. Velocity means speed with a direction.",
+    "tasks": [
+     {
+      "setup": {
+       "target_angle": 3.141592653589793,
+       "pitch_radius": 0.05,
+       "elapsed_time": 1
+      },
+      "predict": {
+       "output_id": "rack_speed",
+       "unit": "m/s",
+       "tolerance": 0.0015707963267948967
+      }
+     },
+     {
+      "setup": {
+       "target_angle": 3.141592653589793,
+       "pitch_radius": 0.1,
+       "elapsed_time": 1
+      },
+      "predict": {
+       "output_id": "rack_speed",
+       "unit": "m/s",
+       "tolerance": 0.0031415926535897933
+      }
+     },
+     {
+      "setup": {
+       "target_angle": 3.141592653589793,
+       "pitch_radius": 0.05,
+       "elapsed_time": 3
+      },
+      "predict": {
+       "output_id": "rack_speed",
+       "unit": "m/s",
+       "tolerance": 1e-06
+      }
+     }
+    ],
+    "explain_after": [
+     {
+      "text": "While the drive turns, a larger pitch radius gives more rack travel for the same turn.",
+      "formula": {
+       "template": "{pitch_radius} m × {current_angular_frequency} /s = {rack_speed} m/s"
+      }
+     },
+     {
+      "text": "After the drive finishes, the rack stays in its new position but its velocity is zero."
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole machine",
+      "camera_position": [
+       74.1963,
+       51.2709,
+       110.5591
+      ],
+      "camera_target": [
+       0.0,
+       -3.4001,
+       -0.0845
+      ],
+      "focus_part_ids": [
+       "base",
+       "handwheel",
+       "pinion",
+       "rack_carrier",
+       "left_guide",
+       "right_guide"
+      ]
+     },
+     {
+      "id": "drive",
+      "label": "Turning path",
+      "camera_position": [
+       16.0759,
+       11.8454,
+       20.6294
+      ],
+      "camera_target": [
+       0.0,
+       0.0,
+       -3.3434
+      ],
+      "focus_part_ids": [
+       "handwheel",
+       "shaft",
+       "pinion"
+      ]
+     },
+     {
+      "id": "contact",
+      "label": "Meeting teeth",
+      "camera_position": [
+       36.9066,
+       26.2943,
+       55.0462
+      ],
+      "camera_target": [
+       0.0,
+       -0.9001,
+       0.01
+      ],
+      "focus_part_ids": [
+       "pinion",
+       "rack_teeth"
+      ]
+     },
+     {
+      "id": "travel",
+      "label": "Straight travel",
+      "camera_position": [
+       74.1963,
+       52.2709,
+       110.7936
+      ],
+      "camera_target": [
+       0.0,
+       -2.4001,
+       0.15
+      ],
+      "focus_part_ids": [
+       "pinion",
+       "rack_carrier",
+       "left_guide",
+       "right_guide",
+       "scale"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "turn",
+      "kind": "direction",
+      "part_id": "pinion",
+      "text": "Pinion turning",
+      "node_id": "pinion_rotation_rate",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "motion_path",
+      "kind": "flow",
+      "part_id": "handwheel",
+      "text": "Rotation passes along the shaft",
+      "to_part_id": "pinion",
+      "via_part_ids": [
+       "shaft"
+      ]
+     },
+     {
+      "id": "tooth_push",
+      "kind": "flow",
+      "part_id": "pinion",
+      "text": "Motion passes through the teeth",
+      "to_part_id": "rack_teeth"
+     },
+     {
+      "id": "velocity",
+      "kind": "label",
+      "part_id": "rack_carrier",
+      "text": "Rack velocity",
+      "node_id": "rack_speed",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "radius",
+      "kind": "label",
+      "part_id": "pinion",
+      "text": "Pitch radius",
+      "node_id": "pitch_radius",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "position",
+      "kind": "label",
+      "part_id": "rack_carrier",
+      "text": "Travel from start",
+      "node_id": "rack_displacement",
+      "hidden_until": "after_attempt"
+     }
+    ],
+    "phases": {
+     "input_id": "elapsed_time",
+     "items": [
+      {
+       "label": "Drive turns",
+       "until": 2
+      },
+      {
+       "label": "Position held",
+       "until": 10
+      }
+     ]
+    }
+   }
+  },
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-rack-pinion-show-me-challenge",
+   "title": "From turning to straight travel",
+   "question": "How does a rack and pinion turn rotation into straight-line movement?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_rack_pinion",
+   "scene": {
+    "package_digest": "fec46329413970c21f4adad2cd25f8833742c3fb0c8011bf5c13f5e5a6332462",
+    "manifest_digest": "84bdc5845eece20da5bde1db56863ccfdc03112528b99c3eccbd57d05966b759"
+   },
+   "method": {
+    "kind": "build_to_goal",
+    "tasks": [
+     {
+      "fixed": {
+       "target_angle": 3.141592653589793,
+       "elapsed_time": 1
+      },
+      "choices": [
+       {
+        "input_id": "pitch_radius",
+        "label": "Pinion pitch radius",
+        "options": [
+         0.03,
+         0.05,
+         0.1
+        ]
+       }
+      ],
+      "goal": {
+       "output_id": "rack_speed",
+       "target": 0.07853981633974483,
+       "tolerance": 0.0015707963267948967
+      }
+     }
+    ],
+    "hint": "Keep the turning rate fixed. A larger pitch radius makes the rack move faster while the drive runs.",
+    "explain_after": [
+     {
+      "text": "The pitch radius sets how much straight travel each turn produces.",
+      "formula": {
+       "template": "{pitch_radius} m × {current_angular_frequency} /s = {rack_speed} m/s"
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole machine",
+      "camera_position": [
+       74.1963,
+       51.2709,
+       110.5591
+      ],
+      "camera_target": [
+       0.0,
+       -3.4001,
+       -0.0845
+      ],
+      "focus_part_ids": [
+       "base",
+       "handwheel",
+       "pinion",
+       "rack_carrier",
+       "left_guide",
+       "right_guide"
+      ]
+     },
+     {
+      "id": "drive",
+      "label": "Turning path",
+      "camera_position": [
+       16.0759,
+       11.8454,
+       20.6294
+      ],
+      "camera_target": [
+       0.0,
+       0.0,
+       -3.3434
+      ],
+      "focus_part_ids": [
+       "handwheel",
+       "shaft",
+       "pinion"
+      ]
+     },
+     {
+      "id": "contact",
+      "label": "Meeting teeth",
+      "camera_position": [
+       36.9066,
+       26.2943,
+       55.0462
+      ],
+      "camera_target": [
+       0.0,
+       -0.9001,
+       0.01
+      ],
+      "focus_part_ids": [
+       "pinion",
+       "rack_teeth"
+      ]
+     },
+     {
+      "id": "travel",
+      "label": "Straight travel",
+      "camera_position": [
+       74.1963,
+       52.2709,
+       110.7936
+      ],
+      "camera_target": [
+       0.0,
+       -2.4001,
+       0.15
+      ],
+      "focus_part_ids": [
+       "pinion",
+       "rack_carrier",
+       "left_guide",
+       "right_guide",
+       "scale"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "turn",
+      "kind": "direction",
+      "part_id": "pinion",
+      "text": "Pinion turning",
+      "node_id": "pinion_rotation_rate",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "motion_path",
+      "kind": "flow",
+      "part_id": "handwheel",
+      "text": "Rotation passes along the shaft",
+      "to_part_id": "pinion",
+      "via_part_ids": [
+       "shaft"
+      ]
+     },
+     {
+      "id": "tooth_push",
+      "kind": "flow",
+      "part_id": "pinion",
+      "text": "Motion passes through the teeth",
+      "to_part_id": "rack_teeth"
+     },
+     {
+      "id": "velocity",
+      "kind": "label",
+      "part_id": "rack_carrier",
+      "text": "Rack velocity",
+      "node_id": "rack_speed",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "radius",
+      "kind": "label",
+      "part_id": "pinion",
+      "text": "Pitch radius",
+      "node_id": "pitch_radius",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "position",
+      "kind": "label",
+      "part_id": "rack_carrier",
+      "text": "Travel from start",
+      "node_id": "rack_displacement",
+      "hidden_until": "after_attempt"
+     }
+    ],
+    "phases": {
+     "input_id": "elapsed_time",
+     "items": [
+      {
+       "label": "Drive turns",
+       "until": 2
+      },
+      {
+       "label": "Position held",
+       "until": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

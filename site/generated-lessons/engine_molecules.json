@@ -1,0 +1,648 @@
+{
+ "format": "gurumode-lesson-pack-1",
+ "opening": "step_by_step",
+ "rationale": "Start with the visible atoms, then reveal how bonds and lone pairs explain their different shapes.",
+ "lessons": [
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-molecules-show-me",
+   "title": "Why methane, ammonia and water have different shapes",
+   "question": "What shape do methane, ammonia and water molecules take, and why?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_molecules",
+   "scene": {
+    "package_digest": "30bf1f9d73ece3830d2977511395a537d1462da2b9a2030566df960fbd1549e6",
+    "manifest_digest": "6fd041a0c3ca46976b0c2633eec33d47598f27741a7acfc3d9d15a312d32b736"
+   },
+   "method": {
+    "kind": "step_by_step",
+    "steps": [
+     {
+      "title": "Methane spreads out",
+      "text": "Methane has a central carbon joined to hydrogens. The atoms form a tetrahedron: a shape with triangular faces, not a flat cross.",
+      "highlight": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "hydrogen_3",
+       "hydrogen_4"
+      ],
+      "marks": [
+       "bond_count",
+       "angle"
+      ],
+      "watch": "Notice the bonds pointing out into space toward the corners of the faint tetrahedral guide.",
+      "set": {
+       "molecule_index": 0
+      },
+      "view": "whole"
+     },
+     {
+      "title": "Ammonia makes a pyramid",
+      "text": "Now look at ammonia. Its nitrogen and hydrogens form a triangular pyramid; the lobe represents a lone pair, electrons not shared in a bond.",
+      "highlight": [
+       "central_atom",
+       "bond_1",
+       "bond_2",
+       "bond_3",
+       "lone_pair_1"
+      ],
+      "marks": [
+       "bond_count",
+       "pair_label",
+       "angle"
+      ],
+      "watch": "Notice the pyramid of atoms and the lone-pair lobe where methane had another bond.",
+      "set": {
+       "molecule_index": 1
+      },
+      "view": "ammonia"
+     },
+     {
+      "title": "Why the bonds crowd closer",
+      "text": "The glow marks where electron pairs repel. A lone pair takes more space near the centre than a bonding pair, pushing bonds closer; the lobe is a symbol, not a measured boundary.",
+      "highlight": [
+       "central_atom",
+       "lone_pair_1"
+      ],
+      "marks": [
+       "near_centre",
+       "pair_label"
+      ],
+      "watch": "Look beside nitrogen: the lone-pair symbol occupies space near the glowing centre.",
+      "view": "pair_close"
+     },
+     {
+      "title": "Count domains, name atoms",
+      "text": "An electron domain is a bond or lone pair. Domains spread roughly tetrahedrally, but molecular shape counts only atoms; this explains the trend, not exact angles.",
+      "highlight": [
+       "bond_1",
+       "bond_2",
+       "bond_3",
+       "lone_pair_1",
+       "tetrahedral_guide"
+      ],
+      "marks": [
+       "bond_count"
+      ],
+      "watch": "Compare the bonds and lone pair with the tetrahedral guide; the lone pair is not an extra atom.",
+      "view": "domains",
+      "formula": {
+       "template": "{bonding_domains} + {show_lp1} + {show_lp2} = {four} electron domains"
+      }
+     },
+     {
+      "title": "Water bends",
+      "text": "Select water instead: oxygen has fewer bonds and more lone pairs, so the atoms form a bent shape. The smaller shown bond angle illustrates stronger crowding by lone pairs.",
+      "highlight": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "lone_pair_1",
+       "lone_pair_2"
+      ],
+      "marks": [
+       "bond_count",
+       "angle"
+      ],
+      "watch": "Notice the bent line of atoms, the extra lone-pair lobe and the smaller representative bond-angle readout.",
+      "set": {
+       "molecule_index": 2
+      },
+      "view": "water"
+     },
+     {
+      "title": "Back to only bonds?",
+      "text": "Imagine selecting methane instead of water, leaving no lone pairs around the centre. Will the number of bonding domains go up, go down or stay the same?",
+      "highlight": [
+       "central_atom",
+       "tetrahedral_guide"
+      ],
+      "marks": [
+       "bond_count"
+      ],
+      "view": "whole",
+      "predict": {
+       "question": "When you switch from water to methane, will the number of bonding domains go up, go down or stay the same?",
+       "set": {
+        "molecule_index": 0
+       },
+       "output_id": "bonding_domains",
+       "explanation": "It goes up because methane has bonds in all the domain positions, whereas water has lone pairs in some of them. Selecting another molecule compares structures; it is not a chemical transformation."
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole molecule",
+      "camera_position": [
+       8.0168,
+       4.8934,
+       9.1371
+      ],
+      "camera_target": [
+       0.7071,
+       -1.0,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "hydrogen_3",
+       "hydrogen_4",
+       "tetrahedral_guide"
+      ]
+     },
+     {
+      "id": "ammonia",
+      "label": "Atoms and lone pair",
+      "camera_position": [
+       8.0168,
+       5.5584,
+       9.1371
+      ],
+      "camera_target": [
+       0.7071,
+       -0.335,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "hydrogen_3",
+       "lone_pair_1"
+      ]
+     },
+     {
+      "id": "pair_close",
+      "label": "Near the centre",
+      "camera_position": [
+       0.8838,
+       0.3625,
+       1.1047
+      ],
+      "camera_target": [
+       0.0,
+       -0.35,
+       0.0
+      ]
+     },
+     {
+      "id": "domains",
+      "label": "Domain arrangement",
+      "camera_position": [
+       7.3609,
+       4.9408,
+       8.3359
+      ],
+      "camera_target": [
+       0.6922,
+       -0.4358,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "bond_1",
+       "bond_2",
+       "bond_3",
+       "lone_pair_1",
+       "tetrahedral_guide"
+      ]
+     },
+     {
+      "id": "water",
+      "label": "Bent water",
+      "camera_position": [
+       7.1379,
+       4.8499,
+       7.592
+      ],
+      "camera_target": [
+       0.7071,
+       -0.335,
+       -0.4465
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "lone_pair_1",
+       "lone_pair_2"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "bond_count",
+      "kind": "label",
+      "part_id": "central_atom",
+      "text": "Bonding domains",
+      "node_id": "bonding_domains"
+     },
+     {
+      "id": "angle",
+      "kind": "label",
+      "part_id": "bond_1",
+      "text": "Representative bond angle",
+      "node_id": "bond_angle"
+     },
+     {
+      "id": "pair_label",
+      "kind": "label",
+      "part_id": "lone_pair_1",
+      "text": "Lone pair: electrons not shared in a bond"
+     },
+     {
+      "id": "near_centre",
+      "kind": "pulse",
+      "part_id": "central_atom",
+      "text": "Electron pairs repel near the centre"
+     }
+    ]
+   }
+  },
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-molecules-show-me-try",
+   "title": "Why methane, ammonia and water have different shapes",
+   "question": "What shape do methane, ammonia and water molecules take, and why?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_molecules",
+   "scene": {
+    "package_digest": "30bf1f9d73ece3830d2977511395a537d1462da2b9a2030566df960fbd1549e6",
+    "manifest_digest": "6fd041a0c3ca46976b0c2633eec33d47598f27741a7acfc3d9d15a312d32b736"
+   },
+   "method": {
+    "kind": "predict_and_try",
+    "prompt": "Predict how many bonding domains each molecule has, then run the model to see the answer. A bonding domain is a shared electron pair joining atoms.",
+    "tasks": [
+     {
+      "setup": {
+       "molecule_index": 0
+      },
+      "predict": {
+       "output_id": "bonding_domains",
+       "unit": "no unit",
+       "tolerance": 0.08
+      }
+     },
+     {
+      "setup": {
+       "molecule_index": 1
+      },
+      "predict": {
+       "output_id": "bonding_domains",
+       "unit": "no unit",
+       "tolerance": 0.06
+      }
+     },
+     {
+      "setup": {
+       "molecule_index": 2
+      },
+      "predict": {
+       "output_id": "bonding_domains",
+       "unit": "no unit",
+       "tolerance": 0.04
+      }
+     }
+    ],
+    "explain_after": [
+     {
+      "text": "Each bond counts as a bonding domain. Lone pairs complete the electron-domain arrangement but do not count as atoms in the molecular shape.",
+      "formula": {
+       "template": "{bonding_domains} + {show_lp1} + {show_lp2} = {four} electron domains"
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole molecule",
+      "camera_position": [
+       8.0168,
+       4.8934,
+       9.1371
+      ],
+      "camera_target": [
+       0.7071,
+       -1.0,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "hydrogen_3",
+       "hydrogen_4",
+       "tetrahedral_guide"
+      ]
+     },
+     {
+      "id": "ammonia",
+      "label": "Atoms and lone pair",
+      "camera_position": [
+       8.0168,
+       5.5584,
+       9.1371
+      ],
+      "camera_target": [
+       0.7071,
+       -0.335,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "hydrogen_3",
+       "lone_pair_1"
+      ]
+     },
+     {
+      "id": "pair_close",
+      "label": "Near the centre",
+      "camera_position": [
+       0.8838,
+       0.3625,
+       1.1047
+      ],
+      "camera_target": [
+       0.0,
+       -0.35,
+       0.0
+      ]
+     },
+     {
+      "id": "domains",
+      "label": "Domain arrangement",
+      "camera_position": [
+       7.3609,
+       4.9408,
+       8.3359
+      ],
+      "camera_target": [
+       0.6922,
+       -0.4358,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "bond_1",
+       "bond_2",
+       "bond_3",
+       "lone_pair_1",
+       "tetrahedral_guide"
+      ]
+     },
+     {
+      "id": "water",
+      "label": "Bent water",
+      "camera_position": [
+       7.1379,
+       4.8499,
+       7.592
+      ],
+      "camera_target": [
+       0.7071,
+       -0.335,
+       -0.4465
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "lone_pair_1",
+       "lone_pair_2"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "bond_count",
+      "kind": "label",
+      "part_id": "central_atom",
+      "text": "Bonding domains",
+      "node_id": "bonding_domains",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "angle",
+      "kind": "label",
+      "part_id": "bond_1",
+      "text": "Representative bond angle",
+      "node_id": "bond_angle",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "pair_label",
+      "kind": "label",
+      "part_id": "lone_pair_1",
+      "text": "Lone pair: electrons not shared in a bond"
+     },
+     {
+      "id": "near_centre",
+      "kind": "pulse",
+      "part_id": "central_atom",
+      "text": "Electron pairs repel near the centre"
+     }
+    ]
+   }
+  },
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-molecules-show-me-challenge",
+   "title": "Why methane, ammonia and water have different shapes",
+   "question": "What shape do methane, ammonia and water molecules take, and why?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_molecules",
+   "scene": {
+    "package_digest": "30bf1f9d73ece3830d2977511395a537d1462da2b9a2030566df960fbd1549e6",
+    "manifest_digest": "6fd041a0c3ca46976b0c2633eec33d47598f27741a7acfc3d9d15a312d32b736"
+   },
+   "method": {
+    "kind": "build_to_goal",
+    "tasks": [
+     {
+      "fixed": {},
+      "choices": [
+       {
+        "input_id": "molecule_index",
+        "label": "Molecule: methane, ammonia or water",
+        "options": [
+         0,
+         1,
+         2
+        ]
+       }
+      ],
+      "goal": {
+       "output_id": "bonding_domains",
+       "target": 3,
+       "tolerance": 0.06
+      }
+     }
+    ],
+    "hint": "Choose the molecule whose atoms form a pyramid. Count bonds, not lone-pair symbols.",
+    "explain_after": [
+     {
+      "text": "Ammonia has a pyramid of atoms around nitrogen. Its lone pair completes the approximately tetrahedral electron-domain arrangement.",
+      "formula": {
+       "template": "{bonding_domains} + {show_lp1} + {show_lp2} = {four} electron domains"
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole molecule",
+      "camera_position": [
+       8.0168,
+       4.8934,
+       9.1371
+      ],
+      "camera_target": [
+       0.7071,
+       -1.0,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "hydrogen_3",
+       "hydrogen_4",
+       "tetrahedral_guide"
+      ]
+     },
+     {
+      "id": "ammonia",
+      "label": "Atoms and lone pair",
+      "camera_position": [
+       8.0168,
+       5.5584,
+       9.1371
+      ],
+      "camera_target": [
+       0.7071,
+       -0.335,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "hydrogen_3",
+       "lone_pair_1"
+      ]
+     },
+     {
+      "id": "pair_close",
+      "label": "Near the centre",
+      "camera_position": [
+       0.8838,
+       0.3625,
+       1.1047
+      ],
+      "camera_target": [
+       0.0,
+       -0.35,
+       0.0
+      ]
+     },
+     {
+      "id": "domains",
+      "label": "Domain arrangement",
+      "camera_position": [
+       7.3609,
+       4.9408,
+       8.3359
+      ],
+      "camera_target": [
+       0.6922,
+       -0.4358,
+       0.0
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "bond_1",
+       "bond_2",
+       "bond_3",
+       "lone_pair_1",
+       "tetrahedral_guide"
+      ]
+     },
+     {
+      "id": "water",
+      "label": "Bent water",
+      "camera_position": [
+       7.1379,
+       4.8499,
+       7.592
+      ],
+      "camera_target": [
+       0.7071,
+       -0.335,
+       -0.4465
+      ],
+      "focus_part_ids": [
+       "central_atom",
+       "hydrogen_1",
+       "hydrogen_2",
+       "lone_pair_1",
+       "lone_pair_2"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "bond_count",
+      "kind": "label",
+      "part_id": "central_atom",
+      "text": "Bonding domains",
+      "node_id": "bonding_domains",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "angle",
+      "kind": "label",
+      "part_id": "bond_1",
+      "text": "Representative bond angle",
+      "node_id": "bond_angle",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "pair_label",
+      "kind": "label",
+      "part_id": "lone_pair_1",
+      "text": "Lone pair: electrons not shared in a bond"
+     },
+     {
+      "id": "near_centre",
+      "kind": "pulse",
+      "part_id": "central_atom",
+      "text": "Electron pairs repel near the centre"
+     }
+    ]
+   }
+  }
+ ]
+}

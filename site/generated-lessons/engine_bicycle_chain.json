@@ -1,0 +1,735 @@
+{
+ "format": "gurumode-lesson-pack-1",
+ "opening": "step_by_step",
+ "rationale": "Following motion from the pedals through the chain makes the wheel-speed rule easier to understand.",
+ "lessons": [
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-bicycle-chain-show-me",
+   "title": "How the chain changes wheel speed",
+   "question": "How do bicycle gears and the chain change how fast the rear wheel turns?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_bicycle_chain",
+   "scene": {
+    "package_digest": "176839b57023c921daf8d093e4c2bef79c139a909129777243f8b4007d5f3f21",
+    "manifest_digest": "7b0643c58e279c54b5fafba8539cbd3e7b1497ee526220ef0f7a2fd19cac9261"
+   },
+   "method": {
+    "kind": "step_by_step",
+    "steps": [
+     {
+      "title": "A chain joins the gears",
+      "text": "This bicycle drive carries motion from the pedals to the rear wheel. Look at the chain loop joining the front toothed ring to the rear toothed wheel, called a sprocket.",
+      "highlight": [
+       "right_pedal",
+       "chainring",
+       "chain",
+       "rear_sprocket",
+       "rim"
+      ],
+      "marks": [
+       "wheel_rate"
+      ],
+      "watch": "The pedals, chain and rear wheel move together; the frame stays still.",
+      "set": {
+       "front_teeth": 40,
+       "rear_teeth": 20,
+       "pedaling_frequency": 1
+      },
+      "view": "whole"
+     },
+     {
+      "title": "Follow the motion",
+      "text": "The pedal turns the crank arm and front ring. The ring pulls the chain, which turns the rear sprocket and the wheel through the hub, the wheel's central connector.",
+      "highlight": [
+       "right_crank",
+       "chainring",
+       "chain",
+       "rear_sprocket",
+       "rear_hub"
+      ],
+      "marks": [
+       "cadence",
+       "rear_turn"
+      ],
+      "watch": "Follow the turning crank to the moving chain, then to the rear sprocket and hub turning together.",
+      "view": "path"
+     },
+     {
+      "title": "Why tooth counts matter",
+      "text": "The chain catches the rear teeth without slipping. More rear teeth need more chain travel for each turn; the dots show motion carried by the chain, and the glow marks where it pulls.",
+      "highlight": [
+       "chain",
+       "rear_sprocket"
+      ],
+      "marks": [
+       "motion",
+       "contact_glow",
+       "rear_count"
+      ],
+      "watch": "At the rear sprocket, the moving chain carries the teeth around with it.",
+      "view": "contact"
+     },
+     {
+      "title": "The wheel-speed rule",
+      "text": "Multiply the pedaling rate by front teeth divided by rear teeth to get the wheel's turning rate. Here the rear sprocket and wheel always turn together.",
+      "highlight": [
+       "chainring",
+       "rear_sprocket"
+      ],
+      "marks": [
+       "front_count",
+       "rear_count",
+       "cadence",
+       "rear_turn"
+      ],
+      "watch": "The larger front ring turns more slowly than the smaller rear sprocket, while the chain joins their motion.",
+      "view": "gears",
+      "formula": {
+       "template": "{pedaling_frequency} × {front_teeth} ÷ {rear_teeth} = {rear_frequency} rpm"
+      }
+     },
+     {
+      "title": "A bigger rear sprocket",
+      "text": "Keep pedaling at the same rate but use more rear teeth. The wheel now turns more slowly because each rear turn needs more chain, while the front ring moves chain at the same rate.",
+      "highlight": [
+       "rear_sprocket",
+       "rear_hub",
+       "rim"
+      ],
+      "marks": [
+       "rear_count",
+       "wheel_rate"
+      ],
+      "watch": "The rear sprocket is larger and the wheel turns more slowly; the pedaling rate stays unchanged.",
+      "set": {
+       "rear_teeth": 28
+      },
+      "view": "wheel"
+     },
+     {
+      "title": "What if pedaling stops?",
+      "text": "Keep these gears, but stop the pedals. Remember that this drive keeps the rear sprocket joined to the wheel, without coasting: what happens to the wheel's turning rate?",
+      "highlight": [
+       "right_pedal",
+       "chainring",
+       "chain",
+       "rim"
+      ],
+      "marks": [
+       "wheel_rate"
+      ],
+      "view": "whole",
+      "predict": {
+       "question": "Will the wheel's turning rate go up, go down, or stay the same when pedaling stops?",
+       "set": {
+        "pedaling_frequency": 0
+       },
+       "output_id": "rear_frequency",
+       "explanation": "It goes down to zero because the chain stops and the rear sprocket stays joined to the wheel. This simplified drive does not allow the wheel to coast independently."
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole bicycle drive",
+      "camera_position": [
+       85.0736,
+       62.8523,
+       141.1719
+      ],
+      "camera_target": [
+       -11.3,
+       0.0,
+       1.5
+      ],
+      "focus_part_ids": [
+       "frame",
+       "right_pedal",
+       "left_pedal",
+       "chainring",
+       "chain",
+       "rear_sprocket",
+       "tire"
+      ]
+     },
+     {
+      "id": "path",
+      "label": "Motion path",
+      "camera_position": [
+       64.3355,
+       33.4873,
+       92.8051
+      ],
+      "camera_target": [
+       2.025,
+       -7.15,
+       2.5
+      ],
+      "focus_part_ids": [
+       "right_crank",
+       "chainring",
+       "chain",
+       "rear_sprocket",
+       "rear_hub"
+      ]
+     },
+     {
+      "id": "contact",
+      "label": "Chain meets rear teeth",
+      "camera_position": [
+       18.5922,
+       19.1933,
+       50.6518
+      ],
+      "camera_target": [
+       -10.8375,
+       0.0,
+       8.0
+      ],
+      "focus_part_ids": [
+       "chain",
+       "rear_sprocket"
+      ]
+     },
+     {
+      "id": "gears",
+      "label": "Compare the gears",
+      "camera_position": [
+       64.3355,
+       40.6373,
+       98.3051
+      ],
+      "camera_target": [
+       2.025,
+       0.0,
+       8.0
+      ],
+      "focus_part_ids": [
+       "chainring",
+       "chain",
+       "rear_sprocket"
+      ]
+     },
+     {
+      "id": "wheel",
+      "label": "Rear wheel connection",
+      "camera_position": [
+       56.1335,
+       48.4007,
+       108.5899
+      ],
+      "camera_target": [
+       -18.0,
+       0.0527,
+       1.15
+      ],
+      "focus_part_ids": [
+       "rear_sprocket",
+       "rear_hub",
+       "spokes",
+       "rim"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "cadence",
+      "kind": "direction",
+      "part_id": "chainring",
+      "text": "Pedaling rate",
+      "node_id": "pedaling_frequency"
+     },
+     {
+      "id": "rear_turn",
+      "kind": "direction",
+      "part_id": "rear_sprocket",
+      "text": "Rear turning rate",
+      "node_id": "rear_frequency"
+     },
+     {
+      "id": "motion",
+      "kind": "flow",
+      "part_id": "chainring",
+      "text": "Motion carried by the chain",
+      "to_part_id": "rear_sprocket",
+      "via_part_ids": [
+       "chain"
+      ]
+     },
+     {
+      "id": "contact_glow",
+      "kind": "pulse",
+      "part_id": "rear_sprocket",
+      "text": "Chain pulls the teeth"
+     },
+     {
+      "id": "front_count",
+      "kind": "label",
+      "part_id": "chainring",
+      "text": "Front teeth",
+      "node_id": "front_teeth"
+     },
+     {
+      "id": "rear_count",
+      "kind": "label",
+      "part_id": "rear_sprocket",
+      "text": "Rear teeth",
+      "node_id": "rear_teeth"
+     },
+     {
+      "id": "wheel_rate",
+      "kind": "label",
+      "part_id": "rim",
+      "text": "Wheel turning rate",
+      "node_id": "rear_frequency"
+     }
+    ]
+   }
+  },
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-bicycle-chain-show-me-try",
+   "title": "How the chain changes wheel speed",
+   "question": "How do bicycle gears and the chain change how fast the rear wheel turns?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_bicycle_chain",
+   "scene": {
+    "package_digest": "176839b57023c921daf8d093e4c2bef79c139a909129777243f8b4007d5f3f21",
+    "manifest_digest": "7b0643c58e279c54b5fafba8539cbd3e7b1497ee526220ef0f7a2fd19cac9261"
+   },
+   "method": {
+    "kind": "predict_and_try",
+    "prompt": "Predict the rear turning rate for each setup, then run the model to see the answer.",
+    "tasks": [
+     {
+      "setup": {
+       "front_teeth": 32,
+       "rear_teeth": 16,
+       "pedaling_frequency": 1
+      },
+      "predict": {
+       "output_id": "rear_frequency",
+       "unit": "Hz",
+       "tolerance": 0.04
+      }
+     },
+     {
+      "setup": {
+       "front_teeth": 48,
+       "rear_teeth": 20,
+       "pedaling_frequency": 1.5
+      },
+      "predict": {
+       "output_id": "rear_frequency",
+       "unit": "Hz",
+       "tolerance": 0.072
+      }
+     }
+    ],
+    "explain_after": [
+     {
+      "text": "Each crank turn moves a length of chain set by the front teeth; the rear teeth determine how many wheel turns that chain produces.",
+      "formula": {
+       "template": "{pedaling_frequency} × {front_teeth} ÷ {rear_teeth} = {rear_frequency} rpm"
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole bicycle drive",
+      "camera_position": [
+       85.0736,
+       62.8523,
+       141.1719
+      ],
+      "camera_target": [
+       -11.3,
+       0.0,
+       1.5
+      ],
+      "focus_part_ids": [
+       "frame",
+       "right_pedal",
+       "left_pedal",
+       "chainring",
+       "chain",
+       "rear_sprocket",
+       "tire"
+      ]
+     },
+     {
+      "id": "path",
+      "label": "Motion path",
+      "camera_position": [
+       64.3355,
+       33.4873,
+       92.8051
+      ],
+      "camera_target": [
+       2.025,
+       -7.15,
+       2.5
+      ],
+      "focus_part_ids": [
+       "right_crank",
+       "chainring",
+       "chain",
+       "rear_sprocket",
+       "rear_hub"
+      ]
+     },
+     {
+      "id": "contact",
+      "label": "Chain meets rear teeth",
+      "camera_position": [
+       18.5922,
+       19.1933,
+       50.6518
+      ],
+      "camera_target": [
+       -10.8375,
+       0.0,
+       8.0
+      ],
+      "focus_part_ids": [
+       "chain",
+       "rear_sprocket"
+      ]
+     },
+     {
+      "id": "gears",
+      "label": "Compare the gears",
+      "camera_position": [
+       64.3355,
+       40.6373,
+       98.3051
+      ],
+      "camera_target": [
+       2.025,
+       0.0,
+       8.0
+      ],
+      "focus_part_ids": [
+       "chainring",
+       "chain",
+       "rear_sprocket"
+      ]
+     },
+     {
+      "id": "wheel",
+      "label": "Rear wheel connection",
+      "camera_position": [
+       56.1335,
+       48.4007,
+       108.5899
+      ],
+      "camera_target": [
+       -18.0,
+       0.0527,
+       1.15
+      ],
+      "focus_part_ids": [
+       "rear_sprocket",
+       "rear_hub",
+       "spokes",
+       "rim"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "cadence",
+      "kind": "direction",
+      "part_id": "chainring",
+      "text": "Pedaling rate",
+      "node_id": "pedaling_frequency",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "rear_turn",
+      "kind": "direction",
+      "part_id": "rear_sprocket",
+      "text": "Rear turning rate",
+      "node_id": "rear_frequency",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "motion",
+      "kind": "flow",
+      "part_id": "chainring",
+      "text": "Motion carried by the chain",
+      "to_part_id": "rear_sprocket",
+      "via_part_ids": [
+       "chain"
+      ]
+     },
+     {
+      "id": "contact_glow",
+      "kind": "pulse",
+      "part_id": "rear_sprocket",
+      "text": "Chain pulls the teeth"
+     },
+     {
+      "id": "front_count",
+      "kind": "label",
+      "part_id": "chainring",
+      "text": "Front teeth",
+      "node_id": "front_teeth",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "rear_count",
+      "kind": "label",
+      "part_id": "rear_sprocket",
+      "text": "Rear teeth",
+      "node_id": "rear_teeth",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "wheel_rate",
+      "kind": "label",
+      "part_id": "rim",
+      "text": "Wheel turning rate",
+      "node_id": "rear_frequency",
+      "hidden_until": "after_attempt"
+     }
+    ]
+   }
+  },
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-bicycle-chain-show-me-challenge",
+   "title": "How the chain changes wheel speed",
+   "question": "How do bicycle gears and the chain change how fast the rear wheel turns?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_bicycle_chain",
+   "scene": {
+    "package_digest": "176839b57023c921daf8d093e4c2bef79c139a909129777243f8b4007d5f3f21",
+    "manifest_digest": "7b0643c58e279c54b5fafba8539cbd3e7b1497ee526220ef0f7a2fd19cac9261"
+   },
+   "method": {
+    "kind": "build_to_goal",
+    "tasks": [
+     {
+      "fixed": {
+       "pedaling_frequency": 1
+      },
+      "choices": [
+       {
+        "input_id": "front_teeth",
+        "label": "Front teeth",
+        "options": [
+         32,
+         40,
+         48
+        ]
+       },
+       {
+        "input_id": "rear_teeth",
+        "label": "Rear teeth",
+        "options": [
+         16,
+         20,
+         28
+        ]
+       }
+      ],
+      "goal": {
+       "output_id": "rear_frequency",
+       "target": 2.0,
+       "tolerance": 0.04
+      }
+     }
+    ],
+    "hint": "Compare front teeth with rear teeth. Their ratio tells you how many wheel turns each crank turn produces.",
+    "explain_after": [
+     {
+      "text": "Different pairs of tooth counts can give the same ratio and therefore the same wheel turning rate.",
+      "formula": {
+       "template": "{front_teeth} ÷ {rear_teeth} = {gear_ratio}"
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole bicycle drive",
+      "camera_position": [
+       85.0736,
+       62.8523,
+       141.1719
+      ],
+      "camera_target": [
+       -11.3,
+       0.0,
+       1.5
+      ],
+      "focus_part_ids": [
+       "frame",
+       "right_pedal",
+       "left_pedal",
+       "chainring",
+       "chain",
+       "rear_sprocket",
+       "tire"
+      ]
+     },
+     {
+      "id": "path",
+      "label": "Motion path",
+      "camera_position": [
+       64.3355,
+       33.4873,
+       92.8051
+      ],
+      "camera_target": [
+       2.025,
+       -7.15,
+       2.5
+      ],
+      "focus_part_ids": [
+       "right_crank",
+       "chainring",
+       "chain",
+       "rear_sprocket",
+       "rear_hub"
+      ]
+     },
+     {
+      "id": "contact",
+      "label": "Chain meets rear teeth",
+      "camera_position": [
+       18.5922,
+       19.1933,
+       50.6518
+      ],
+      "camera_target": [
+       -10.8375,
+       0.0,
+       8.0
+      ],
+      "focus_part_ids": [
+       "chain",
+       "rear_sprocket"
+      ]
+     },
+     {
+      "id": "gears",
+      "label": "Compare the gears",
+      "camera_position": [
+       64.3355,
+       40.6373,
+       98.3051
+      ],
+      "camera_target": [
+       2.025,
+       0.0,
+       8.0
+      ],
+      "focus_part_ids": [
+       "chainring",
+       "chain",
+       "rear_sprocket"
+      ]
+     },
+     {
+      "id": "wheel",
+      "label": "Rear wheel connection",
+      "camera_position": [
+       56.1335,
+       48.4007,
+       108.5899
+      ],
+      "camera_target": [
+       -18.0,
+       0.0527,
+       1.15
+      ],
+      "focus_part_ids": [
+       "rear_sprocket",
+       "rear_hub",
+       "spokes",
+       "rim"
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "cadence",
+      "kind": "direction",
+      "part_id": "chainring",
+      "text": "Pedaling rate",
+      "node_id": "pedaling_frequency",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "rear_turn",
+      "kind": "direction",
+      "part_id": "rear_sprocket",
+      "text": "Rear turning rate",
+      "node_id": "rear_frequency",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "motion",
+      "kind": "flow",
+      "part_id": "chainring",
+      "text": "Motion carried by the chain",
+      "to_part_id": "rear_sprocket",
+      "via_part_ids": [
+       "chain"
+      ]
+     },
+     {
+      "id": "contact_glow",
+      "kind": "pulse",
+      "part_id": "rear_sprocket",
+      "text": "Chain pulls the teeth"
+     },
+     {
+      "id": "front_count",
+      "kind": "label",
+      "part_id": "chainring",
+      "text": "Front teeth",
+      "node_id": "front_teeth",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "rear_count",
+      "kind": "label",
+      "part_id": "rear_sprocket",
+      "text": "Rear teeth",
+      "node_id": "rear_teeth",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "wheel_rate",
+      "kind": "label",
+      "part_id": "rim",
+      "text": "Wheel turning rate",
+      "node_id": "rear_frequency",
+      "hidden_until": "after_attempt"
+     }
+    ]
+   }
+  }
+ ]
+}

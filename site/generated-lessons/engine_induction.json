@@ -1,0 +1,743 @@
+{
+ "format": "gurumode-lesson-pack-1",
+ "opening": "step_by_step",
+ "rationale": "Follow the changing magnetic influence from the magnet to the coil, then separate voltage from current.",
+ "lessons": [
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-induction-show-me",
+   "title": "How a moving magnet makes current",
+   "question": "How does a moving magnet make a current in a coil?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_induction",
+   "scene": {
+    "package_digest": "3ccdb8f6e6f5bf09487580b11600f99616d7304dbc769512a1852f06d1d36611",
+    "manifest_digest": "b278581f675ba40d4a9f6cf1597faa0d5b5656e048f5d5bb87a2c27d12a1257e"
+   },
+   "method": {
+    "kind": "step_by_step",
+    "steps": [
+     {
+      "title": "A magnet beside a coil",
+      "text": "This apparatus turns magnet motion into an electrical effect. Look at the magnet beside the stationary loops of copper wire.",
+      "highlight": [
+       "magnet",
+       "winding"
+      ],
+      "marks": [
+       "speed"
+      ],
+      "watch": "The magnet sits to the right of the coil; the copper loops stay fixed on their support.",
+      "set": {
+       "initial_position": 0.08,
+       "axial_velocity": 0.016,
+       "polarity": 1,
+       "circuit_closed": 1,
+       "elapsed_time": 0
+      },
+      "view": "whole"
+     },
+     {
+      "title": "A path for current",
+      "text": "The coil connects to wires, a resistor and a closed switch. Voltage is an electrical push; current is charge flowing around this complete path.",
+      "highlight": [
+       "winding",
+       "leads",
+       "resistor",
+       "switch_blade",
+       "meter_face"
+      ],
+      "marks": [
+       "voltage",
+       "current"
+      ],
+      "watch": "Trace the visible wires from the coil through the circuit; the switch bridge touches both contacts.",
+      "view": "circuit"
+     },
+     {
+      "title": "Change creates the push",
+      "text": "Moving away changes the magnet's magnetic influence through the loops. The glow marks where that change produces voltage; it is not a picture of the magnetic field.",
+      "highlight": [
+       "winding",
+       "terminals"
+      ],
+      "marks": [
+       "induction",
+       "voltage"
+      ],
+      "watch": "The copper winding glows to mark where voltage is produced, and its terminals carry the voltage label.",
+      "view": "coil_close"
+     },
+     {
+      "title": "From voltage to current",
+      "text": "The faster the magnetic influence changes, the greater the voltage magnitude. With the circuit closed, current equals voltage divided by resistance, which limits flow.",
+      "highlight": [
+       "resistor",
+       "meter_face"
+      ],
+      "marks": [
+       "current"
+      ],
+      "watch": "The resistor sits in the current path, and the current display shows the resulting flow.",
+      "view": "resistance",
+      "formula": {
+       "template": "{induced_voltage} V ÷ {circuit_resistance} ohm = {circuit_current} A"
+      }
+     },
+     {
+      "title": "Slower motion, less current",
+      "text": "Now halve the magnet's speed at the same starting position. Its magnetic influence changes more slowly, so the voltage and current both decrease.",
+      "highlight": [
+       "magnet",
+       "winding",
+       "meter_face"
+      ],
+      "marks": [
+       "speed",
+       "voltage",
+       "current"
+      ],
+      "watch": "Compare the magnet's velocity label with the smaller voltage and current readings.",
+      "set": {
+       "axial_velocity": 0.008
+      },
+      "view": "magnet_coil"
+     },
+     {
+      "title": "What if the path breaks?",
+      "text": "Keep the magnet's motion unchanged, but open the switch. Voltage can exist without a complete path; what will happen to the circulating current?",
+      "highlight": [
+       "switch_contacts",
+       "switch_blade"
+      ],
+      "marks": [
+       "voltage",
+       "current"
+      ],
+      "view": "switch_close",
+      "predict": {
+       "question": "Will the circulating current go up, go down or stay the same when the switch opens?",
+       "set": {
+        "circuit_closed": 0
+       },
+       "output_id": "circuit_current",
+       "explanation": "The current goes down to zero because opening the switch breaks the circulating path. The moving magnet still produces voltage across the coil."
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole apparatus",
+      "camera_position": [
+       82.3309,
+       74.6591,
+       -129.3771
+      ],
+      "camera_target": [
+       0.0,
+       6.05,
+       0.0
+      ],
+      "focus_part_ids": [
+       "base",
+       "guide",
+       "magnet",
+       "winding",
+       "leads",
+       "resistor",
+       "switch_blade",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "circuit",
+      "label": "Closed path",
+      "camera_position": [
+       27.9925,
+       30.6771,
+       -48.5682
+      ],
+      "camera_target": [
+       0.0,
+       7.35,
+       -4.58
+      ],
+      "focus_part_ids": [
+       "winding",
+       "terminals",
+       "leads",
+       "resistor",
+       "switch_blade",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "coil_close",
+      "label": "Where voltage appears",
+      "camera_position": [
+       11.9968,
+       18.9973,
+       -20.8646
+      ],
+      "camera_target": [
+       0.0,
+       9.0,
+       -2.0125
+      ],
+      "focus_part_ids": [
+       "winding",
+       "terminals"
+      ]
+     },
+     {
+      "id": "resistance",
+      "label": "Voltage and current",
+      "camera_position": [
+       12.2366,
+       16.1139,
+       -34.8447
+      ],
+      "camera_target": [
+       -4.7,
+       2.0,
+       -8.23
+      ],
+      "focus_part_ids": [
+       "resistor",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "magnet_coil",
+      "label": "Motion and response",
+      "camera_position": [
+       15.8781,
+       20.5817,
+       -29.2063
+      ],
+      "camera_target": [
+       0.0,
+       7.35,
+       -4.255
+      ],
+      "focus_part_ids": [
+       "magnet",
+       "winding",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "switch_close",
+      "label": "Break the path",
+      "camera_position": [
+       12.6816,
+       4.3222,
+       -12.214
+      ],
+      "camera_target": [
+       10.0,
+       2.0875,
+       -8.0
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "voltage",
+      "kind": "label",
+      "part_id": "terminals",
+      "text": "Induced voltage",
+      "node_id": "induced_voltage"
+     },
+     {
+      "id": "current",
+      "kind": "label",
+      "part_id": "meter_face",
+      "text": "Circulating current",
+      "node_id": "circuit_current"
+     },
+     {
+      "id": "induction",
+      "kind": "pulse",
+      "part_id": "winding",
+      "text": "Changing magnetic influence produces voltage"
+     },
+     {
+      "id": "speed",
+      "kind": "label",
+      "part_id": "magnet",
+      "text": "Magnet velocity",
+      "node_id": "axial_velocity"
+     }
+    ],
+    "phases": {
+     "input_id": "elapsed_time",
+     "items": [
+      {
+       "label": "Moving away",
+       "until": 5
+      },
+      {
+       "label": "Farther away",
+       "until": 10
+      }
+     ]
+    }
+   }
+  },
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-induction-show-me-try",
+   "title": "How a moving magnet makes current",
+   "question": "How does a moving magnet make a current in a coil?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_induction",
+   "scene": {
+    "package_digest": "3ccdb8f6e6f5bf09487580b11600f99616d7304dbc769512a1852f06d1d36611",
+    "manifest_digest": "b278581f675ba40d4a9f6cf1597faa0d5b5656e048f5d5bb87a2c27d12a1257e"
+   },
+   "method": {
+    "kind": "predict_and_try",
+    "prompt": "Predict the circulating current for each case, then run the model to see the answer.",
+    "tasks": [
+     {
+      "setup": {
+       "initial_position": 0.08,
+       "axial_velocity": 0.016,
+       "polarity": 1,
+       "circuit_closed": 1,
+       "elapsed_time": 0
+      },
+      "predict": {
+       "output_id": "circuit_current",
+       "unit": "A",
+       "tolerance": 1e-06
+      }
+     },
+     {
+      "setup": {
+       "initial_position": 0.08,
+       "axial_velocity": 0.008,
+       "polarity": 1,
+       "circuit_closed": 1,
+       "elapsed_time": 0
+      },
+      "predict": {
+       "output_id": "circuit_current",
+       "unit": "A",
+       "tolerance": 1e-06
+      }
+     }
+    ],
+    "explain_after": [
+     {
+      "text": "At the same position, moving the magnet faster produces more voltage."
+     },
+     {
+      "text": "When the circuit is closed, divide the voltage by the resistance to find the current.",
+      "formula": {
+       "template": "{induced_voltage} V ÷ {circuit_resistance} ohm = {circuit_current} A"
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole apparatus",
+      "camera_position": [
+       82.3309,
+       74.6591,
+       -129.3771
+      ],
+      "camera_target": [
+       0.0,
+       6.05,
+       0.0
+      ],
+      "focus_part_ids": [
+       "base",
+       "guide",
+       "magnet",
+       "winding",
+       "leads",
+       "resistor",
+       "switch_blade",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "circuit",
+      "label": "Closed path",
+      "camera_position": [
+       27.9925,
+       30.6771,
+       -48.5682
+      ],
+      "camera_target": [
+       0.0,
+       7.35,
+       -4.58
+      ],
+      "focus_part_ids": [
+       "winding",
+       "terminals",
+       "leads",
+       "resistor",
+       "switch_blade",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "coil_close",
+      "label": "Where voltage appears",
+      "camera_position": [
+       11.9968,
+       18.9973,
+       -20.8646
+      ],
+      "camera_target": [
+       0.0,
+       9.0,
+       -2.0125
+      ],
+      "focus_part_ids": [
+       "winding",
+       "terminals"
+      ]
+     },
+     {
+      "id": "resistance",
+      "label": "Voltage and current",
+      "camera_position": [
+       12.2366,
+       16.1139,
+       -34.8447
+      ],
+      "camera_target": [
+       -4.7,
+       2.0,
+       -8.23
+      ],
+      "focus_part_ids": [
+       "resistor",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "magnet_coil",
+      "label": "Motion and response",
+      "camera_position": [
+       15.8781,
+       20.5817,
+       -29.2063
+      ],
+      "camera_target": [
+       0.0,
+       7.35,
+       -4.255
+      ],
+      "focus_part_ids": [
+       "magnet",
+       "winding",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "switch_close",
+      "label": "Break the path",
+      "camera_position": [
+       12.6816,
+       4.3222,
+       -12.214
+      ],
+      "camera_target": [
+       10.0,
+       2.0875,
+       -8.0
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "voltage",
+      "kind": "label",
+      "part_id": "terminals",
+      "text": "Induced voltage",
+      "node_id": "induced_voltage",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "current",
+      "kind": "label",
+      "part_id": "meter_face",
+      "text": "Circulating current",
+      "node_id": "circuit_current",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "induction",
+      "kind": "pulse",
+      "part_id": "winding",
+      "text": "Changing magnetic influence produces voltage"
+     },
+     {
+      "id": "speed",
+      "kind": "label",
+      "part_id": "magnet",
+      "text": "Magnet velocity",
+      "node_id": "axial_velocity",
+      "hidden_until": "after_attempt"
+     }
+    ],
+    "phases": {
+     "input_id": "elapsed_time",
+     "items": [
+      {
+       "label": "Moving away",
+       "until": 5
+      },
+      {
+       "label": "Farther away",
+       "until": 10
+      }
+     ]
+    }
+   }
+  },
+  {
+   "format": "gurumode-lesson-1",
+   "lesson_id": "engine-induction-show-me-challenge",
+   "title": "How a moving magnet makes current",
+   "question": "How does a moving magnet make a current in a coil?",
+   "creator": {
+    "name": "GuruMode example",
+    "initial": "G"
+   },
+   "lab_topic": "engine_induction",
+   "scene": {
+    "package_digest": "3ccdb8f6e6f5bf09487580b11600f99616d7304dbc769512a1852f06d1d36611",
+    "manifest_digest": "b278581f675ba40d4a9f6cf1597faa0d5b5656e048f5d5bb87a2c27d12a1257e"
+   },
+   "method": {
+    "kind": "build_to_goal",
+    "tasks": [
+     {
+      "fixed": {
+       "initial_position": 0.08,
+       "polarity": 1,
+       "elapsed_time": 0
+      },
+      "choices": [
+       {
+        "input_id": "axial_velocity",
+        "label": "Magnet velocity",
+        "options": [
+         0.004,
+         0.008,
+         0.016
+        ]
+       },
+       {
+        "input_id": "circuit_closed",
+        "label": "Circuit closure",
+        "options": [
+         0,
+         1
+        ]
+       }
+      ],
+      "goal": {
+       "output_id": "circuit_current",
+       "target": 1.6058546345254798e-05,
+       "tolerance": 1e-06
+      }
+     }
+    ],
+    "hint": "Keep the magnet at the same position. Speed controls the voltage, but the circuit must be closed for current to circulate.",
+    "explain_after": [
+     {
+      "text": "The speed sets the voltage at this position, and a closed path lets that voltage drive current.",
+      "formula": {
+       "template": "{induced_voltage} V ÷ {circuit_resistance} ohm = {available_closed_current} A"
+      }
+     }
+    ]
+   },
+   "overlay": {
+    "views": [
+     {
+      "id": "whole",
+      "label": "Whole apparatus",
+      "camera_position": [
+       82.3309,
+       74.6591,
+       -129.3771
+      ],
+      "camera_target": [
+       0.0,
+       6.05,
+       0.0
+      ],
+      "focus_part_ids": [
+       "base",
+       "guide",
+       "magnet",
+       "winding",
+       "leads",
+       "resistor",
+       "switch_blade",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "circuit",
+      "label": "Closed path",
+      "camera_position": [
+       27.9925,
+       30.6771,
+       -48.5682
+      ],
+      "camera_target": [
+       0.0,
+       7.35,
+       -4.58
+      ],
+      "focus_part_ids": [
+       "winding",
+       "terminals",
+       "leads",
+       "resistor",
+       "switch_blade",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "coil_close",
+      "label": "Where voltage appears",
+      "camera_position": [
+       11.9968,
+       18.9973,
+       -20.8646
+      ],
+      "camera_target": [
+       0.0,
+       9.0,
+       -2.0125
+      ],
+      "focus_part_ids": [
+       "winding",
+       "terminals"
+      ]
+     },
+     {
+      "id": "resistance",
+      "label": "Voltage and current",
+      "camera_position": [
+       12.2366,
+       16.1139,
+       -34.8447
+      ],
+      "camera_target": [
+       -4.7,
+       2.0,
+       -8.23
+      ],
+      "focus_part_ids": [
+       "resistor",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "magnet_coil",
+      "label": "Motion and response",
+      "camera_position": [
+       15.8781,
+       20.5817,
+       -29.2063
+      ],
+      "camera_target": [
+       0.0,
+       7.35,
+       -4.255
+      ],
+      "focus_part_ids": [
+       "magnet",
+       "winding",
+       "meter_face"
+      ]
+     },
+     {
+      "id": "switch_close",
+      "label": "Break the path",
+      "camera_position": [
+       12.6816,
+       4.3222,
+       -12.214
+      ],
+      "camera_target": [
+       10.0,
+       2.0875,
+       -8.0
+      ]
+     }
+    ],
+    "marks": [
+     {
+      "id": "voltage",
+      "kind": "label",
+      "part_id": "terminals",
+      "text": "Induced voltage",
+      "node_id": "induced_voltage",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "current",
+      "kind": "label",
+      "part_id": "meter_face",
+      "text": "Circulating current",
+      "node_id": "circuit_current",
+      "hidden_until": "after_attempt"
+     },
+     {
+      "id": "induction",
+      "kind": "pulse",
+      "part_id": "winding",
+      "text": "Changing magnetic influence produces voltage"
+     },
+     {
+      "id": "speed",
+      "kind": "label",
+      "part_id": "magnet",
+      "text": "Magnet velocity",
+      "node_id": "axial_velocity",
+      "hidden_until": "after_attempt"
+     }
+    ],
+    "phases": {
+     "input_id": "elapsed_time",
+     "items": [
+      {
+       "label": "Moving away",
+       "until": 5
+      },
+      {
+       "label": "Farther away",
+       "until": 10
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
