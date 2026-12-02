@@ -1,5 +1,5 @@
 {
-  "build": "founder-review-2026-12-02.site-3",
+  "build": "founder-review-2026-12-02.site-4",
   "created": "2026-12-02",
   "topics": 7,
   "engine_simulations": 5,
@@ -7,6 +7,6 @@
   "live_generation": false,
   "account_saving": false,
   "prepared_simulations": true,
-  "source_digest": "bcf023578a7ee6415ff9bc3c38a9a4043899d46c1e555abcd689fe5ca1283245",
+  "source_digest": "6494b2b9a67356fe38ffe4354dfefd28fd9e1ec0c752126f332c8a3bdac1657c",
   "independent_teacher_review": "pending"
 }
