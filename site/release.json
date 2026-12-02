@@ -1,12 +1,12 @@
 {
-  "build": "founder-review-2026-12-02.site-1",
+  "build": "founder-review-2026-12-02.site-2",
   "created": "2026-12-02",
-  "topics": 6,
-  "engine_simulations": 4,
+  "topics": 7,
+  "engine_simulations": 5,
   "picture_lessons": 2,
   "live_generation": false,
   "account_saving": false,
   "prepared_simulations": true,
-  "source_digest": "4e6ce42307ec3c58b37cc533187c6a0b949a6bb958d4fdc23888b62883bc96d3",
+  "source_digest": "44ce1d1413b1ccdf946ba49998295b1aab83feba53d1b94b4d44be4dcb1a9bee",
   "independent_teacher_review": "pending"
 }
